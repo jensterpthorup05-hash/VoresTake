@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+<html lang="da">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Vores Take</title>
+
+<style>
+body {
+    margin: 0;
+    font-family: "Helvetica Neue", Arial, sans-serif;
+    background: #f5f2eb;
+    color: #111;
+}
+
+/* HEADER */
+header {
+    text-align: center;
+    padding: 80px 20px 40px;
+}
+
+header img {
+    width: 180px;
+    margin-bottom: 20px;
+}
+
+h1 {
+    font-size: 60px;
+    margin: 0;
+    letter-spacing: 3px;
+}
+
+.tagline {
+    font-size: 18px;
+    opacity: 0.7;
+}
+
+.coming {
+    margin-top: 10px;
+    font-weight: bold;
+}
+
+/* GENEREL */
+section {
+    max-width: 900px;
+    margin: auto;
+    padding: 50px 20px;
+}
+
+h2 {
+    text-align: center;
+    font-size: 32px;
+    margin-bottom: 25px;
+}
+
+/* OM OS */
+.about p {
+    line-height: 1.7;
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+/* CARD */
+.card {
+    background: white;
+    padding: 25px;
+    border-radius: 12px;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.05);
+    text-align: center;
+}
+
+/* BUTTON */
+button {
+    padding: 12px 25px;
+    background: black;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+button:hover {
+    opacity: 0.8;
+}
+
+/* LINKS */
+a {
+    color: black;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+/* KONTAKT */
+.contact p {
+    text-align: center;
+    margin: 10px 0;
+}
+
+/* FOOTER */
+footer {
+    text-align: center;
+    padding: 30px;
+    opacity: 0.6;
+}
+</style>
+
+</head>
+
+<body>
+
+<header>
+    <!-- Sæt jeres logo her -->
+    <img src="logo.png" alt="Vores Take logo">
+
+    <h1>VORES TAKE</h1>
+    <p class="tagline">Humor. Nyheder. Historier.</p>
+    <p class="coming">🎧 Coming Soon</p>
+</header>
+
+<section class="about">
+    <h2>🎙️ Om os</h2>
+
+    <p>
+        Vi er Jens og Frederik – to gode venner, der deler en stor interesse for nyheder, humor og historie.
+        Med "Vores Take" har vi skabt en podcast, hvor vi kan kombinere alt det, vi selv elsker –
+        og dele det med jer.
+    </p>
+
+    <p>
+        Vores koncept er simpelt: Vi tager aktuelle emner, spændende historier og skæve nyheder,
+        og giver vores helt egen vinkel – altid med plads til både grin og eftertanke.
+    </p>
+
+    <p>
+        Vores helt store drøm er at formidle vores perspektiver på en måde, der både underholder
+        og giver noget at tænke over.
+    </p>
+
+    <p>
+        Vi er altid neutrale i vores tilgang til specifikke emner, og vi tager alvorlige ting seriøst.
+        For os handler det om balance mellem humor og respekt.
+    </p>
+
+    <!-- Tilføj jeres billede hvis I vil -->
+    <!-- <img src="jeresbillede.jpg" style="width:100%; border-radius:12px; margin-top:20px;"> -->
+</section>
+
+<section>
+    <h2>🚀 Første episode er på vej</h2>
+
+    <div class="card">
+        <h3>Vi lancerer snart...</h3>
+
+        <p>
+            Vi arbejder lige nu på de første episoder af "Vores Take".
+            Glæd jer til humor, nyheder og historier – fortalt på vores måde.
+        </p>
+
+        <p style="opacity:0.7;">
+            Kommende emner:<br>
+            • Skøre nyheder fra verden<br>
+            • Historier du ikke vidste fandtes<br>
+            • Vores ærlige take på aktuelle emner
+        </p>
+
+        <p>Følg os for updates 👇</p>
+
+        <a href="https://instagram.com/VoresTake" target="_blank">
+            <button>Følg os på Instagram</button>
+        </a>
+    </div>
+</section>
+
+<section class="contact">
+    <h2>📩 Kontakt</h2>
+
+    <p>Har du et take? Eller vil du samarbejde med os?</p>
+
+    <p>
+        Du kan snart finde os på:<br>
+        <b>Podimo & Spotify</b> 🎧
+    </p>
+
+    <p><b>Mail:</b> kommer snart</p>
+
+    <p>
+        <b>Instagram:</b> 
+        <a href="https://instagram.com/VoresTake" target="_blank">@VoresTake</a>
+    </p>
+
+    <p>Følg med – vi glæder os til at dele vores take med jer!</p>
+</section>
+
+<footer>
+    © 2026 Vores Take
+</footer>
+
+</body>
+</html>
